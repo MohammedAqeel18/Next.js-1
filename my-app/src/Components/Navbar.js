@@ -7,6 +7,7 @@ export default function Navbar(){
 
     <div className="space-x-6" > 
     <Link href="/"> Home</Link>
+    <Link href="/CSR"> CSR</Link>
     <Link href="/SSG"> SSG</Link>
     <Link href="/SSR"> SSR</Link>
         </div>
